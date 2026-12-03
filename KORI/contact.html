@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact with the personal of KŌRI">
+    <meta name="author" content="Mihai Alexadru Gavril">
+    <meta name="keywords" content="Restaurant, Food, Sushi, Fish, Japan, Luxury, Team">
+    <title>KŌRI — Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="recursos/js/burguer.js" defer></script>
+</head>
+<body class="page-contact">
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container header__inner">
+            <a href="index.html" class="brand" aria-label="KŌRI - Home">
+                <svg class="brand__mark" viewBox="0 0 600 180" role="img" aria-label="KŌRI"><text x="50%" y="70%" text-anchor="middle">KŌRI</text></svg>
+            </a>
+
+            <button class="menu-toggle" id="nav-icon" aria-label="Open Menu" aria-controls="primary-navigation" aria-expanded="false">
+                <span></span><span></span>
+            </button>
+
+            <nav class="primary-nav" id="primary-navigation" aria-label="Primary">
+                <ul class="primary-nav__list">
+                    <li><a href="index.html" class="nav-link" data-replace="Home"><span>Home</span></a></li>
+                    <li><a href="team.html" class="nav-link nav-link--active" data-replace="Team" aria-current="page"><span>Team</span></a></li>
+                    <li><a href="menu.html" class="nav-link" data-replace="Menu"><span>Menu</span></a></li>
+                    <li><a href="contact.html" class="nav-link" data-replace="contact"><span>contact</span></a></li>
+                </ul>
+                <a href="contact.html" class="btn btn--cream primary-nav__cta">
+                    <span>Reserve a table</span>
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M8 7H17V16" stroke="currentColor" stroke-width="1.4" stroke-linejoin="miter"/></svg>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+
+    <section class="contact">
+        <div class="container">
+            <span class="eyebrow">04. CONTACT</span>
+            <h1 class="section-title">CONTACT US AND<br>TAKE A SEAT</h1>
+            <p class="contact__intro">A moment of calm. A taste of Japan.<br>We look forward to welcoming you to KORI.</p>
+
+            <div class="contact__grid">
+                <div class="contact__info">
+                    <div class="contact__info-head">
+                        <span class="contact__eyebrow">FIND US IN GRANADA</span>
+                        <h2 class="contact__subtitle">Let’s plan your visit</h2>
+                        <p class="contact__text">For reservations, special requests or a little more information, get in touch with our team.</p>
+                    </div>
+
+                    <div class="contact__details">
+                        <div class="contact__item">
+                            <span class="contact__label">ADDRESS</span>
+                            <p>Calle Sakura 12, Granada</p>
+                        </div>
+
+                        <div class="contact__item">
+                            <span class="contact__label">TELEPHONE</span>
+                            <p><a href="tel:+34694248591">+34 694 248 591</a></p>
+                        </div>
+
+                        <div class="contact__item">
+                            <span class="contact__label">EMAIL</span>
+                            <p><a href="mailto:kori@gmail.com">kori@gmail.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact__map">
+                        <iframe 
+                            src="https://www.openstreetmap.org/export/embed.html?bbox=-3.608%2C37.168%2C-3.588%2C37.182&amp;layer=mapnik&amp;marker=37.175%2C-3.598" 
+                            title="Mapa de ubicación de KŌRI en Granada">
+                        </iframe>
+                    </div>
+                </div>
+
+                <div class="contact__form-card">
+                    <header class="contact__form-header">
+                        <span class="contact__form-eyebrow">RESERVATIONS</span>
+                        <h2 class="contact__form-title">Reserve your table</h2>
+                        <p class="contact__form-desc">Tell us a little about your visit. Fields marked * are required.</p>
+                    </header>
+
+                    <form class="contact__form" action="#" method="post">
+                        <div class="contact__form-row">
+                            <div class="form-group">
+                                <label for="full-name">Full name *</label>
+                                <input type="text" id="full-name" name="full-name" placeholder="Your full name" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email address *</label>
+                                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                            </div>
+                        </div>
+
+                        <div class="contact__form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone number *</label>
+                                <input type="tel" id="phone" name="phone" placeholder="Include country code" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="guests">Number of guests *</label>
+                                <select id="guests" name="guests" required>
+                                    <option value="" disabled selected>Select guests</option>
+                                    <option value="1">1 Guest</option>
+                                    <option value="2">2 Guests</option>
+                                    <option value="3">3 Guests</option>
+                                    <option value="4">4 Guests</option>
+                                    <option value="5">5 Guests</option>
+                                    <option value="6">6+ Guests</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="contact__form-row">
+                            <div class="form-group">
+                                <label for="date">Preferred date *</label>
+                                <input type="text" id="date" name="date" placeholder="DD / MM / YYYY" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="time">Preferred time *</label>
+                                <select id="time" name="time" required>
+                                    <option value="" disabled selected>Select a time</option>
+                                    <option value="13:30">13:30</option>
+                                    <option value="14:30">14:30</option>
+                                    <option value="20:30">20:30</option>
+                                    <option value="21:30">21:30</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="experience">Tasting experience *</label>
+                            <select id="experience" name="experience" required>
+                                <option value="" disabled selected>Choose your experience</option>
+                                <option value="omakase">The KŌRI Omakase - 165€</option>
+                                <option value="seasonal">The Seasonal Edit - 115€</option>
+                                <option value="a-la-carte">Order Off The Menu</option>
+                            </select>
+                            <small class="form-hint">The KŌRI Omakase - 165€ &nbsp;/&nbsp; The Seasonal Edit - 115€ &nbsp;/&nbsp; Order Off The Menu</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="notes">Dietary needs or special requests (optional)</label>
+                            <textarea id="notes" name="notes" rows="4" placeholder="Let us know about allergies, accessibility needs or a special occasion."></textarea>
+                        </div>
+
+                        <div class="form-group form-group--checkbox">
+                            <input type="checkbox" id="privacy" name="privacy" required>
+                            <label for="privacy">I agree to the Privacy Policy and to being contacted about my reservation. *</label>
+                        </div>
+
+                        <button type="submit" class="contact__submit">REQUEST A RESERVATION ↗</button>
+                        <p class="contact__form-note">Your table is confirmed once our team contacts you.<br>For assistance, call +34 694 248 591.</p>
+                    </form>
+                </div>
+            </div>
+
+            <footer class="contact__footer">
+                <p>Tradition, technique and sensitivity. A place to feel welcome.</p>
+            </footer>
+        </div>
+    </section>
+
+
+    <footer class="site-footer">
+        <div class="container site-footer__inner">
+            <div class="site-footer__main">
+                <div class="site-footer__brand">
+                    <a href="index.html" class="site-footer__logo">KŌRI</a>
+                    <p class="site-footer__text">Tradition, technique, sensitivity<br>in a unique culinary experience</p>
+                </div>
+
+                <nav class="site-footer__nav" aria-label="Footer navigation">
+                    <ul class="site-footer__list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="team.html">Team</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <div class="site-footer__cta">
+                    <a href="contact.html" class="btn btn--cream">
+                        <span>Reserve a table</span>
+                        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M8 7H17V16" stroke="currentColor" stroke-width="1.4" stroke-linejoin="miter"/></svg>
+                    </a>
+                </div>
+
+                <ul class="site-footer__list site-footer__list--social">
+                    <li><a href="#">INSTAGRAM</a></li>
+                    <li><a href="#">TRIPADVISOR</a></li>
+                    <li><a href="#">FACEBOOK</a></li>
+                </ul>
+            </div>
+
+            <div class="site-footer__bottom">
+                <p>© 2026 KŌRI. All rights reserved.</p>
+                <ul class="site-footer__legal">
+                    <li><a href="#">Legal Notice</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover the extense dishies of KŌRI">
+    <meta name="author" content="Mihai Alexadru Gavril">
+    <meta name="keywords" content="Restaurant, Food, Sushi, Fish, Japan, Luxury, Team">
+    <title>KŌRI — Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="recursos/js/burguer.js" defer></script>
+</head>
+<body class="page-menu">
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container header__inner">
+            <a href="index.html" class="brand" aria-label="KŌRI - Home">
+                <svg class="brand__mark" viewBox="0 0 600 180" role="img" aria-label="KŌRI"><text x="50%" y="70%" text-anchor="middle">KŌRI</text></svg>
+            </a>
+
+            <button class="menu-toggle" id="nav-icon" aria-label="Open Menu" aria-controls="primary-navigation" aria-expanded="false">
+                <span></span><span></span>
+            </button>
+
+            <nav class="primary-nav" id="primary-navigation" aria-label="Primary">
+                <ul class="primary-nav__list">
+                    <li><a href="index.html" class="nav-link" data-replace="Home"><span>Home</span></a></li>
+                    <li><a href="team.html" class="nav-link nav-link--active" data-replace="Team" aria-current="page"><span>Team</span></a></li>
+                    <li><a href="menu.html" class="nav-link" data-replace="Menu"><span>Menu</span></a></li>
+                    <li><a href="contact.html" class="nav-link" data-replace="contact"><span>contact</span></a></li>
+                </ul>
+                <a href="contact.html" class="btn btn--cream primary-nav__cta">
+                    <span>Reserve a table</span>
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M8 7H17V16" stroke="currentColor" stroke-width="1.4" stroke-linejoin="miter"/></svg>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+
+    <section class="food-slider">
+        <div class="container">
+            <span class="eyebrow">03. MENU</span>
+            <p class="section-title">Tasting experiences</p>
+            <header class="signature__header">
+                <span class="signature__eyebrow">FROM OUR KITCHEN</span>
+                <h2 class="signature__title">Signature Dishes</h2>
+                <p class="signature__subtitle">A closer look at the ingredients, techniques and details behind five KŌRI favourites.</p>
+            </header>
+
+            <div class="carousel">
+                <input type="radio" name="slide" id="s1" checked>
+                <input type="radio" name="slide" id="s2">
+                <input type="radio" name="slide" id="s3">
+                <input type="radio" name="slide" id="s4">
+                <input type="radio" name="slide" id="s5">
+
+                <div class="viewport">
+                    <div class="slider">
+
+                        <div class="card">
+                            <div class="pic">
+                                <img src="recursos/img/slider1.png" alt="Seared Hokkaido Scallop">
+                            </div>
+                            <div class="content">
+                                <div class="content__head">
+                                    <div>
+                                        <h4>01 / SIGNATURE</h4>
+                                        <h5>Hokkaido Scallop</h5>
+                                        <span class="jp-name">HOTATE · 北海道</span>
+                                    </div>
+                                </div>
+                                <p>Sweet Hokkaido scallop, lightly seared to preserve its delicate texture, finished with brown butter, citrus and a touch of sea salt.</p>
+                                <p><strong>Key Ingredients:</strong> Wild Hokkaido scallop, cultured brown butter, yuzu kosho, sea salt flakes.</p>
+                                <p><strong>Technique &amp; Origin:</strong> High-heat binchōtan sear · Nemuro Strait, Hokkaido.</p>
+                                <p><strong>Allergens:</strong> Molluscs, Dairy.</p>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <div class="pic">
+                                <img src="recursos/img/slider2.png" alt="Charcoal-grilled Japanese A5 Wagyu">
+                            </div>
+                            <div class="content">
+                                <div class="content__head">
+                                    <div>
+                                        <h4>02 / SIGNATURE</h4>
+                                        <h5>A5 Wagyu</h5>
+                                        <span class="jp-name">WAGYU · 和牛</span>
+                                    </div>
+                                </div>
+                                <p>Charcoal-grilled Japanese A5 Wagyu served with smoked sea salt, freshly grated hon-wasabi and aged house tare.</p>
+                                <p><strong>Key Ingredients:</strong> A5 Miyazaki ribeye, 24-month aged soy tare, black garlic, fresh Shizuoka wasabi.</p>
+                                <p><strong>Technique &amp; Origin:</strong> White oak charcoal grill · Miyazaki Prefecture.</p>
+                                <p><strong>Allergens:</strong> Soy, Gluten (trace).</p>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <div class="pic">
+                                <img src="recursos/img/slider3.png" alt="Seasonal Tempura assortment">
+                            </div>
+                            <div class="content">
+                                <div class="content__head">
+                                    <div>
+                                        <h4>03 / SIGNATURE</h4>
+                                        <h5>Seasonal Tempura</h5>
+                                        <span class="jp-name">TEMPURA · 天ぷら</span>
+                                    </div>
+                                </div>
+                                <p>Light, crisp seasonal vegetables and langoustine fried to order in small batches, paired with warm dashi broth.</p>
+                                <p><strong>Key Ingredients:</strong> Wild kuruma prawn, maitake mushroom, shiso leaf, first-harvest Uji matcha salt.</p>
+                                <p><strong>Technique &amp; Origin:</strong> Ice-water aerated batter fried in roasted sesame oil.</p>
+                                <p><strong>Allergens:</strong> Crustaceans, Gluten, Sesame, Egg.</p>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <div class="pic">
+                                <img src="recursos/img/slider4.png" alt="Miso-glazed Black Cod">
+                            </div>
+                            <div class="content">
+                                <div class="content__head">
+                                    <div>
+                                        <h4>04 / SIGNATURE</h4>
+                                        <h5>Black Cod Miso</h5>
+                                        <span class="jp-name">GINDARA · 銀だら</span>
+                                    </div>
+                                </div>
+                                <p>72-hour saikyo miso marinated black cod, caramelized slowly over binchotan charcoal and finished with pickled ginger shoot.</p>
+                                <p><strong>Key Ingredients:</strong> Wild black cod, Kyoto Saikyō sweet white miso, hon-mirin, hajikami ginger.</p>
+                                <p><strong>Technique &amp; Origin:</strong> 72-hour cold miso cure &amp; ember glaze · North Pacific.</p>
+                                <p><strong>Allergens:</strong> Fish, Soy.</p>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <div class="pic">
+                                <img src="recursos/img/slider5.png" alt="Chef's Omakase Nigiri selection">
+                            </div>
+                            <div class="content">
+                                <div class="content__head">
+                                    <div>
+                                        <h4>05 / SIGNATURE</h4>
+                                        <h5>Omakase Nigiri</h5>
+                                        <span class="jp-name">NIGIRI · 握り</span>
+                                    </div>
+                                </div>
+                                <p>Chef’s daily selection of aged seasonal fish brushed with nikiri soy over warm red-vinegar seasoned sushi rice.</p>
+                                <p><strong>Key Ingredients:</strong> Aged chūtoro, Hokkaido uni, wild madai, akazu red vinegar rice.</p>
+                                <p><strong>Technique &amp; Origin:</strong> Kombu-jime aging &amp; Edomae hand-pressing · Toyosu Market.</p>
+                                <p><strong>Allergens:</strong> Fish, Soy, Gluten.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <label class="arrow prev p2" for="s1" aria-label="Next">←</label>
+                <label class="arrow prev p3" for="s2" aria-label="Next">←</label>
+                <label class="arrow prev p4" for="s3" aria-label="Next">←</label>
+                <label class="arrow prev p5" for="s4" aria-label="Next">←</label>
+
+                <label class="arrow next n1" for="s2" aria-label="Previous">→</label>
+                <label class="arrow next n2" for="s3" aria-label="Previous">→</label>
+                <label class="arrow next n3" for="s4" aria-label="Previous">→</label>
+                <label class="arrow next n4" for="s5" aria-label="Previous">→</label>
+            </div>
+
+            <footer class="signature__footer">
+                <span class="signature__season-eyebrow">A SEASONAL EXPRESSION OF JAPAN</span>
+                <p class="signature__season-quote">Every menu follows the rhythm of the season.</p>
+            </footer>
+        </div>
+    </section>
+
+
+    <section class="tasting">
+        <img src="recursos/img/sakura.png" alt="" class="sakura" aria-hidden="true">
+        <img src="recursos/img/Botan.png" alt="" class="botan" aria-hidden="true">
+        <div class="container tasting__inner">
+            <div class="tasting__grid">
+                <article class="tasting-card">
+                    <header class="tasting-card__header">
+                        <span class="tasting-card__eyebrow">KŌRI · TASTING EXPERIENCE</span>
+                        <h2 class="tasting-card__name">The KŌRI Omakase</h2>
+                        <p class="tasting-card__price">€165</p>
+                        <p class="tasting-card__desc">An immersive twelfth-course experience exploring the full expression of our kitchen.</p>
+                    </header>
+                    <div class="tasting-card__body">
+                        <h3 class="tasting-card__label">THE EXPERIENCE</h3>
+                        <ol class="tasting-card__list">
+                            <li><strong>01. Zensai</strong> <span>Seasonal Starter</span></li>
+                            <li><strong>02. Sakizuke</strong> <span>Hokkaido Scallop Crudo</span></li>
+                            <li><strong>03. Sashimi Selection</strong> <span>3 kinds</span></li>
+                            <li><strong>04. Suimono</strong> <span>Clear Seasonal Dashi</span></li>
+                            <li><strong>05. Agemono</strong> <span>Kuruma Prawn Tempura</span></li>
+                            <li><strong>06. Sushi</strong> <span>Chef's Nigiri Creation</span></li>
+                            <li><strong>07. Yakimono</strong> <span>Miso Black Cod</span></li>
+                            <li><strong>08. Sunomono</strong> <span>Yuzu &amp; Cucumber Palate Cleanser</span></li>
+                            <li><strong>09. Main</strong> <span>A5 Miyazaki Wagyu</span></li>
+                            <li><strong>10. Pre-Dessert</strong> <span>Hōjicha Granita</span></li>
+                            <li><strong>11. Dessert</strong> <span>Matcha Terrine</span></li>
+                            <li><strong>12. Miso Soup &amp; Tea</strong> <span>Red Miso &amp; Gyokuro</span></li>
+                        </ol>
+                    </div>
+                    <footer class="tasting-card__footer">
+                        <p>Beverage pairing available upon request.</p>
+                    </footer>
+                </article>
+
+                <article class="tasting-card">
+                    <header class="tasting-card__header">
+                        <span class="tasting-card__eyebrow">KŌRI · TASTING EXPERIENCE</span>
+                        <h2 class="tasting-card__name">The Seasonal Edit</h2>
+                        <p class="tasting-card__price">€115</p>
+                        <p class="tasting-card__desc">Seven considered courses celebrating exceptional produce, balance and the changing seasons.</p>
+                    </header>
+                    <div class="tasting-card__body">
+                        <h3 class="tasting-card__label">THE EXPERIENCE</h3>
+                        <ol class="tasting-card__list">
+                            <li><strong>01. Seasonal Overture</strong> <span>Chawanmushi</span></li>
+                            <li><strong>02. Sashimi &amp; Shellfish</strong> <span>Seasonal Selection</span></li>
+                            <li><strong>03. Tempura Selection</strong> <span>Seasonal Platter</span></li>
+                            <li><strong>04. Sushi</strong> <span>3 pcs Aburi Nigiri</span></li>
+                            <li><strong>05. Main</strong> <span>Seared Duck Breast</span></li>
+                            <li><strong>06. Dessert</strong> <span>Yuzu Sorbet</span></li>
+                            <li><strong>07. Miso Soup &amp; Tea</strong> <span>Red Miso &amp; Gyokuro</span></li>
+                        </ol>
+                    </div>
+                    <footer class="tasting-card__footer">
+                        <p>Please inform our team of any dietary requirements.</p>
+                    </footer>
+                </article>
+            </div>
+
+            <footer class="menu__footer">
+                <p class="signature__season-eyebrow">CRAFTED WITH PATIENCE · SERVED IN SILENCE</p>
+            </footer>
+
+        </div>
+    </section>
+
+
+    <footer class="site-footer">
+        <div class="container site-footer__inner">
+            <div class="site-footer__main">
+                <div class="site-footer__brand">
+                    <a href="index.html" class="site-footer__logo">KŌRI</a>
+                    <p class="site-footer__text">Tradition, technique, sensitivity<br>in a unique culinary experience</p>
+                </div>
+
+                <nav class="site-footer__nav" aria-label="Footer navigation">
+                    <ul class="site-footer__list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="team.html">Team</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <div class="site-footer__cta">
+                    <a href="contact.html" class="btn btn--cream">
+                        <span>Reserve a table</span>
+                        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M8 7H17V16" stroke="currentColor" stroke-width="1.4" stroke-linejoin="miter"/></svg>
+                    </a>
+                </div>
+
+                <ul class="site-footer__list site-footer__list--social">
+                    <li><a href="#">INSTAGRAM</a></li>
+                    <li><a href="#">TRIPADVISOR</a></li>
+                    <li><a href="#">FACEBOOK</a></li>
+                </ul>
+            </div>
+
+            <div class="site-footer__bottom">
+                <p>© 2026 KŌRI. All rights reserved.</p>
+                <ul class="site-footer__legal">
+                    <li><a href="#">Legal Notice</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
